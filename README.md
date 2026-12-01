@@ -21,6 +21,12 @@ Run the notebook from top to bottom in a fresh runtime. It contains the canonica
 - Layer timing is independently adjustable; phase offsets remain hypotheses and are not finalized.
 - The bridges are timing/transfer structures, not separate combustion chambers by default.
 
+
+## Combined layout reference
+
+The intended overall arrangement is read as one design: the top view establishes the three-tower radial layout at 120° around the separate central shaft; the cutaway establishes how the three axial rotor layers relate to the stationary bridges. The bridges are **integrated structures between neighbouring tower housings within the continuous casing**, not external pipework.
+
+Each bridge connects one neighbouring pair (A–B, B–C, or C–A). At each of its three axial levels it contains two separate, oppositely directed passage routes. The passage openings face/angle toward the adjacent tower sides, where the rotor-side moving ports are intended to register with the stationary openings during rotation. The exact passage shape, cross-section, and port geometry remain open conceptual details.
 ## Six-stage concept sequence
 
 1. Power
