@@ -45,7 +45,3 @@ The donor reference is a **2005 Ford F-150 5.4L 4×4 Lariat, SuperCrew, 5.5-ft b
 This repository is a conceptual visualization and geometry-coordination project, not validated engineering CAD. The 3D passage lines are schematic visual representations, not detailed passage geometry or validated flow paths. Timing values are editable hypotheses, not optimized results. The model does not establish pressure, displacement, torque, power, efficiency, durability, manufacturability, or vehicle fit.
 
 No manufacturing specifications, material selections, operating procedures, or real-world test guidance are provided.
-
-## HTML workspace
-
-[Open the combined timing simulator and canonical end-view/longitudinal design workspace](tri_rotor_engine_and_timing_workspace.html). The HTML uses the transverse end view as the master geometry reference and preserves the abstract three-tower transfer timing simulator.
