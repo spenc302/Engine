@@ -10,7 +10,7 @@ Run the notebook from top to bottom in a fresh runtime. It contains the canonica
 
 ## Canonical architecture
 
-- **3 radial rotor towers total**, arranged around a separate central shaft/chamber at nominal 120° intervals.
+- **3 rotor towers total**, each with its longitudinal axis parallel to the central longitudinal shaft. Their axes are positioned around the central shaft at nominal 120° intervals when viewed in cross-section.
 - **3 axial rotor layers per tower**: 9 individual rotors total.
 - The central chamber and longitudinal output shaft are separate; there is no central rotor tower.
 - A continuous outer casing surrounds the assembly and incorporates **3 stationary bridge structures**, connecting A–B, B–C, and C–A.
@@ -24,9 +24,9 @@ Run the notebook from top to bottom in a fresh runtime. It contains the canonica
 
 ## Combined layout reference
 
-The intended overall arrangement is read as one design: the top view establishes the three-tower radial layout at 120° around the separate central shaft; the cutaway establishes how the three axial rotor layers relate to the stationary bridges. The bridges are **integrated structures between neighbouring tower housings within the continuous casing**, not external pipework.
+The intended overall arrangement is read as one design: all three rotor towers run lengthwise in the same direction as the central longitudinal shaft. Their parallel axes are arranged around the central shaft at 120° intervals in transverse end view. The top view/end view establishes this radial positioning; the side/cutaway view establishes the three axial rotor layers and bridge passage levels. The bridges are **integrated structures between neighbouring tower housings within the continuous casing**, not external pipework.
 
-Each bridge connects one neighbouring pair (A–B, B–C, or C–A). At each of its three axial levels it contains two separate, oppositely directed passage routes. The passage openings face/angle toward the adjacent tower sides, where the rotor-side moving ports are intended to register with the stationary openings during rotation. The exact passage shape, cross-section, and port geometry remain open conceptual details.
+Each bridge connects one neighbouring pair (A–B, B–C, or C–A) across the space between the parallel tower axes. At each of its three axial levels it contains two separate, oppositely directed passage routes. The passage openings face/angle toward the adjacent tower sides, where the rotor-side moving ports are intended to register with the stationary openings during rotation. The exact passage shape, cross-section, and port geometry remain open conceptual details.
 ## Six-stage concept sequence
 
 1. Power
